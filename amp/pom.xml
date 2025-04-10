@@ -7,15 +7,15 @@
     <packaging>war</packaging>
     <name>Aid Management Platform</name>
     <properties>
-        <wicketVersion>6.29.0</wicketVersion>
+        <wicketVersion>8.17.0</wicketVersion>
         <tomcatVersion>8.5.73</tomcatVersion>
-        <springSecurityVersion>3.1.4.RELEASE</springSecurityVersion>
-        <springVersion>3.0.7.RELEASE</springVersion>
+        <springSecurityVersion>5.7.14</springSecurityVersion>
+        <springVersion>5.2.22.RELEASE</springVersion>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <jackrabbit.version>2.16.2</jackrabbit.version>
         <lucene.version>3.6.2</lucene.version>
         <jersey.version>1.19</jersey.version>
-        <jackson.version>2.9.5</jackson.version>
+        <jackson.version>2.12.7.1</jackson.version>
         <swagger.version>1.5.20</swagger.version>
         <powermock.version>1.6.6</powermock.version>
         <buildSource></buildSource>
@@ -108,7 +108,7 @@
         <dependency>
             <groupId>commons-beanutils</groupId>
             <artifactId>commons-beanutils</artifactId>
-            <version>1.8.0</version>
+            <version>1.10.1</version>
         </dependency>
         <dependency>
             <groupId>commons-chain</groupId>
@@ -123,7 +123,7 @@
         <dependency>
             <groupId>commons-collections</groupId>
             <artifactId>commons-collections</artifactId>
-            <version>3.1</version>
+            <version>3.2.2</version>
         </dependency>
 
         <dependency>
@@ -156,12 +156,12 @@
         <dependency>
             <groupId>commons-fileupload</groupId>
             <artifactId>commons-fileupload</artifactId>
-            <version>1.2.1</version>
+            <version>1.5</version>
         </dependency>
         <dependency>
             <groupId>commons-io</groupId>
             <artifactId>commons-io</artifactId>
-            <version>2.5</version>
+            <version>2.14.0</version>
         </dependency>
         <dependency>
             <groupId>commons-lang</groupId>
@@ -255,7 +255,7 @@
         <dependency>
             <groupId>org.hibernate</groupId>
             <artifactId>hibernate-core</artifactId>
-            <version>4.2.13.Final</version>
+            <version>5.3.20.Final</version>
         </dependency>
         <dependency>
             <groupId>org.hibernate</groupId>
@@ -265,7 +265,7 @@
 		<dependency>
 			<groupId>org.hibernate</groupId>
 			<artifactId>hibernate-validator</artifactId>
-			<version>5.1.1.Final</version>
+			<version>6.0.23.Final</version>
             <exclusions>
             <exclusion>
                 <groupId>com.fasterxml</groupId>
@@ -298,7 +298,7 @@
         <dependency>
             <groupId>com.lowagie</groupId>
             <artifactId>itext</artifactId>
-            <version>2.1.7</version>
+            <version>4.2.1</version>
             <exclusions>
                 <exclusion>
                     <groupId>org.bouncycastle</groupId>
@@ -414,7 +414,7 @@
         <dependency>
             <groupId>org.jdom</groupId>
             <artifactId>jdom</artifactId>
-            <version>1.1</version>
+            <version>2.0.2</version>
         </dependency>
         <dependency>
             <groupId>sleepycat</groupId>
@@ -445,7 +445,7 @@
         <dependency>
             <groupId>org.jsoup</groupId>
             <artifactId>jsoup</artifactId>
-            <version>1.7.1</version>
+            <version>1.15.3</version>
         </dependency>
 
         <dependency>
@@ -596,17 +596,17 @@
         <dependency>
             <groupId>org.apache.poi</groupId>
             <artifactId>poi</artifactId>
-            <version>3.14</version>
+            <version>4.1.1</version>
         </dependency>
         <dependency>
             <groupId>org.apache.poi</groupId>
             <artifactId>poi-scratchpad</artifactId>
-            <version>3.14</version>
+            <version>5.2.1</version>
         </dependency>
         <dependency>
             <groupId>org.apache.poi</groupId>
             <artifactId>poi-ooxml</artifactId>
-            <version>3.14</version>
+            <version>5.4.0</version>
         </dependency>
         <dependency>
             <groupId>org.quartz-scheduler</groupId>
@@ -653,7 +653,7 @@
         <dependency>
             <groupId>ch.qos.logback</groupId>
             <artifactId>logback-classic</artifactId>
-            <version>1.2.9</version>
+            <version>1.2.13</version>
         </dependency>
         <dependency>
             <groupId>org.springframework.security</groupId>
@@ -777,12 +777,12 @@
         <dependency>
             <groupId>xalan</groupId>
             <artifactId>xalan</artifactId>
-            <version>2.7.1</version>
+            <version>2.7.3</version>
         </dependency>
         <dependency>
             <groupId>xerces</groupId>
             <artifactId>xercesImpl</artifactId>
-            <version>2.10.0</version>
+            <version>2.12.2</version>
         </dependency>
         <dependency>
             <groupId>xml-apis</groupId>
@@ -846,7 +846,7 @@
         <dependency>
             <groupId>org.postgresql</groupId>
             <artifactId>postgresql</artifactId>
-            <version>42.3.1</version>
+            <version>42.3.9</version>
         </dependency>
         <dependency>
             <groupId>com.sun.mail</groupId>
@@ -883,7 +883,7 @@
         <dependency>
             <groupId>com.itextpdf</groupId>
             <artifactId>itextpdf</artifactId>
-            <version>5.5.0</version>
+            <version>5.5.13.3</version>
         </dependency>
         <dependency>
             <groupId>com.itextpdf.tool</groupId>
@@ -976,7 +976,7 @@
 		<dependency>
 			<groupId>org.apache.tika</groupId>
 			<artifactId>tika-core</artifactId>
-			<version>1.18</version>
+			<version>1.28.3</version>
 		</dependency>
 
         <dependency>
@@ -1028,7 +1028,7 @@
         <dependency>
             <groupId>org.apache.commons</groupId>
             <artifactId>commons-text</artifactId>
-            <version>1.9</version>
+            <version>1.10.0</version>
         </dependency>
     </dependencies>
 
